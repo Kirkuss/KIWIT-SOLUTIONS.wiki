@@ -1,5 +1,5 @@
 # Planification for our Table Management System project!
-_Or how to be a non chaotic company_
+_Or how to be a non chaotic company in an iterative and incremental way!_
 
 ## Functional Requirements mapping
 ![](https://github.com/Kirkuss/KIWIT-SOLUTIONS/blob/Documents/imgs/mapping.png)
