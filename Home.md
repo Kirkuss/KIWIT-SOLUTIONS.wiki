@@ -1,5 +1,5 @@
 # KiwIT Solutions.
-_Our name is wiki and you are checking our kiwi!_
+_Our name is kiwi and you are checking our wiki!_
 
 ### Welcome to our wiki page!
 We will post any information of interest regarding our organization and the development of projects, use the links on the sidebar in the right side of this page and feel free to check all available information! :D
