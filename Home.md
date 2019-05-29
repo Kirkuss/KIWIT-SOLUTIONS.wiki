@@ -1,7 +1,7 @@
 # KiwIT Solutions.
 
 ### Welcome to our wiki page!
-We will post any information of interest regarding our organization, use the links on this page and feel free to check all available information! :D
+We will post any information of interest regarding our organization, use the links on the sidebar in the right side of this page and feel free to check all available information! :D
 
 [Twitter page](https://twitter.com/KiwIT_Oficial)
 
