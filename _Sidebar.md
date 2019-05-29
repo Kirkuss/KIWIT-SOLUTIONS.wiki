@@ -1,0 +1,1 @@
+[General description and mindset of the company document](https://github.com/Kirkuss/KIWIT-SOLUTIONS/blob/Documents/General%20Description%20-%20KiwIT.pdf)
