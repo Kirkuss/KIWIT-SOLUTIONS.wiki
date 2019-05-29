@@ -1,11 +1,15 @@
 # KiwIT Solutions.
 
 ### Welcome to our wiki page!
-We will post any information of interest regarding our organization, use the links on the sidebar in the right side of this page and feel free to check all available information! :D
+We will post any information of interest regarding our organization and the development of projects, use the links on the sidebar in the right side of this page and feel free to check all available information! :D
 
 [Twitter page](https://twitter.com/KiwIT_Oficial)
 
 [Web page](https://sites.google.com/view/kiwitsolutions/main)
+
+To check any diagram, information about any iteration just check the branches of the repository [https://github.com/Kirkuss/KIWIT-SOLUTIONS](https://github.com/Kirkuss/KIWIT-SOLUTIONS)
+
+Our COO Raquel Del Castillo was in charge of approving and evaluating the commits done to the repository so all the commits should be correct and validated!
 
 To check the mindset of our company, our starting point in economical terms and our main procedures and activities check this document!
 
