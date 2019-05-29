@@ -8,4 +8,5 @@ We will post any information of interest regarding our organization, use the lin
 [Web page](https://sites.google.com/view/kiwitsolutions/main)
 
 To check the mindset of our company, our starting point in economical terms and our main procedures and activities check this document!
+
 [General Description - KiwIT.pdf](https://github.com/Kirkuss/KIWIT-SOLUTIONS/blob/Documents/General%20Description%20-%20KiwIT.pdf)
