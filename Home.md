@@ -17,4 +17,5 @@ To check the mindset of our company, our starting point in economical terms and 
 [General Description - KiwIT.pdf](https://github.com/Kirkuss/KIWIT-SOLUTIONS/blob/Documents/General%20Description%20-%20KiwIT.pdf)
 
 ![](https://github.com/Kirkuss/KIWIT-SOLUTIONS/blob/Documents/imgs/c13f6d1e81f77095484ad03d12983483.png) 
+
 _What a cool logo omg!_
