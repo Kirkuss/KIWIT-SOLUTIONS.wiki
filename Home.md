@@ -8,6 +8,8 @@ We will post any information of interest regarding our organization and the deve
 
 [Web page](https://sites.google.com/view/kiwitsolutions/main)
 
+[Drive repository - (Contains a lot of documents and exercises!)](https://drive.google.com/drive/folders/14aHGrmve1SfGlC8D58tMDzxOlsYP-IH5?usp=sharing)
+
 To check any diagram, information about any iteration of the project development just check the branches of the repository [https://github.com/Kirkuss/KIWIT-SOLUTIONS](https://github.com/Kirkuss/KIWIT-SOLUTIONS)
 
 Our COO Raquel Del Castillo was in charge of approving and evaluating the commits done to the repository so all the commits should be correct and validated!
